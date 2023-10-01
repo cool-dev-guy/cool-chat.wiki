@@ -1,0 +1,11 @@
+Welcome to the cool-chat wiki!
+
+
+----
+
+
+ENCRYPTION:
+Currently the encryption this website use is `AES` provided by browsers subtle crypto,the code is copied from link-lock project and the message encryption.js is written specifically for the app.
+
+----
+
